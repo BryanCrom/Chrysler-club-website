@@ -1,8 +1,8 @@
 import car1 from "../assets/car1.jpg";
 import car3 from "../assets/car3.jpg";
-import car4 from "../assets/car4.jpg";
+import car2 from "../assets/car2.jpg";
 import top from "../assets/chrysler-building.png";
-import membership_form from "../assets/MEMBERSHIP APPLICATION.pdf";
+import membership_form from "../assets/MEMBERSHIP_APPLICATION.pdf";
 
 import OfferText from "../components/OfferText";
 import TextBlock from "../components/TextBlock";
@@ -12,7 +12,7 @@ import { offerInfo, homePageInfo } from "../constants";
 
 const HomePage = () => {
   return (
-    <div className="mx-5 mt-32 max-w-6xl md:mt-44 xl:mx-auto">
+    <main className="mx-auto mt-32 max-w-6xl px-5 sm:mt-40 md:mt-44">
       <div className="my-5">
         <Border>
           <img src={top} height="100%" width="100%" />
@@ -50,13 +50,13 @@ const HomePage = () => {
         </Border>
         <div className="order-last">
           <Border>
-            <img src={car4} height="100%" width="100%" />
+            <img src={car2} height="100%" width="100%" />
           </Border>
         </div>
         <div className="row-span-2">
           <Border>
             <div className="flex h-full flex-col items-center justify-between">
-              <h1 className="mb-4 text-center text-3xl font-bold underline">
+              <h1 className="mb-4 text-center font-serif text-3xl font-bold underline">
                 What We Offer
               </h1>
               {offerInfo.map((info, index) => (
@@ -71,22 +71,20 @@ const HomePage = () => {
 
       <div className="my-5">
         <Border>
-          <h1 className="mb-4 text-center text-3xl font-bold underline">
+          <h2 className="mb-4 text-center font-serif text-3xl font-bold underline">
             Membership
-          </h1>
-          <p className="mb-4 text-center text-xl">
-            The annual membership cost is $50 for individuals and $55 for
-            families. The membership includes 6 magazines a year, access to the
-            spare parts, access to the club library, and events organised by the
-            club.
+          </h2>
+          <p className="mb-4 text-center font-serif text-xl">
+            The annual membership cost is $50. The membership includes 6
+            magazines a year, access to the spare parts, access to the club
+            library, and events organised by the club.
           </p>
 
-          <p className="my-2 text-center text-xl">
+          <p className="my-2 text-center font-serif text-xl">
             To Join the Chrysler Club please{" "}
             <a
-              className="text-blue-700 underline"
+              className="font-serif text-blue-700 underline"
               href={membership_form}
-              target="_blank"
             >
               Click Here
             </a>{" "}
@@ -94,7 +92,7 @@ const HomePage = () => {
             CLICK, select PRINT, then fill the form and mail it to Po Box 75-673
             Manurewa, Auckland 2243 or email it to{" "}
             <a
-              className="mktNoTrack break-words text-blue-700 underline"
+              className="mktNoTrack break-words font-serif text-blue-700 underline"
               href="mailto:chryslerrestorersclubnz@gmail.com"
             >
               chryslerrestorersclubnz@gmail.com
@@ -102,7 +100,7 @@ const HomePage = () => {
           </p>
         </Border>
       </div>
-    </div>
+    </main>
   );
 };
 
