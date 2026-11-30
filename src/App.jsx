@@ -1,8 +1,7 @@
 import { Routes, Route } from "react-router";
+import { websiteRoutes } from "./constants";
 
 import Navbar from "./components/Navbar.jsx";
-import HomePage from "./pages/HomePage.jsx";
-import ContactPage from "./pages/ContactPage.jsx";
 import Footer from "./components/Footer.jsx";
 
 const App = () => {
@@ -10,8 +9,9 @@ const App = () => {
     <>
       <Navbar />
       <Routes>
-        <Route path="/" element={<HomePage />} />
-        <Route path="/contact" element={<ContactPage />} />
+        {websiteRoutes.map((value, index) => (
+          <Route key={index} path={value.path} element={value.element} />
+        ))}
       </Routes>
       <Footer />
     </>

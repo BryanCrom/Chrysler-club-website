@@ -4,10 +4,7 @@ import car2 from "../assets/car2.jpg";
 import top from "../assets/chrysler-building.png";
 import membership_form from "../assets/MEMBERSHIP_APPLICATION.pdf";
 
-import OfferText from "../components/OfferText";
-import TextBlock from "../components/TextBlock";
-import Border from "../components/Border";
-
+import { OfferText, TextBlock, Border } from "../components";
 import { offerInfo, homePageInfo } from "../constants";
 
 const HomePage = () => {
@@ -59,9 +56,9 @@ const HomePage = () => {
               <h1 className="mb-4 text-center font-serif text-3xl font-bold underline">
                 What We Offer
               </h1>
-              {offerInfo.map((info, index) => (
+              {offerInfo.map((value, index) => (
                 <div key={index} className="my-4">
-                  <OfferText {...info} />
+                  <OfferText {...value} />
                 </div>
               ))}
             </div>

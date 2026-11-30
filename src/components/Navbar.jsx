@@ -3,6 +3,7 @@ import { IconMenuDeep } from "@tabler/icons-react";
 
 import chryslerSticker from "../assets/Chrysler-Sticker.png";
 import useNav from "../hooks/useNav";
+import { websiteRoutes } from "../constants";
 
 const Navbar = () => {
   const { detailsRef } = useNav();
@@ -23,19 +24,15 @@ const Navbar = () => {
             </h1>
 
             <div className="hidden grow items-center justify-end gap-2 md:gap-4 xl:flex">
-              <Link
-                to="/"
-                className="btn btn-ghost btn-lg rounded-xl font-serif"
-              >
-                Home
-              </Link>
-
-              <Link
-                to="/contact"
-                className="btn btn-ghost btn-lg rounded-xl font-serif"
-              >
-                Contact Us
-              </Link>
+              {websiteRoutes.map((value, index) => (
+                <Link
+                  key={index}
+                  to={value.path}
+                  className="btn btn-ghost btn-lg rounded-xl font-serif"
+                >
+                  {value.title}
+                </Link>
+              ))}
             </div>
 
             <details
@@ -46,24 +43,17 @@ const Navbar = () => {
                 <IconMenuDeep />
               </summary>
               <ul className="z-1 menu dropdown-content gap-2 rounded-2xl bg-base-100 shadow-md">
-                <li>
-                  <Link
-                    to="/"
-                    className="btn btn-ghost btn-lg rounded-xl font-serif"
-                    onClick={() => (detailsRef.current.open = false)}
-                  >
-                    Home
-                  </Link>
-                </li>
-                <li>
-                  <Link
-                    to="/contact"
-                    className="btn btn-ghost btn-lg rounded-xl font-serif"
-                    onClick={() => (detailsRef.current.open = false)}
-                  >
-                    Contact Us
-                  </Link>
-                </li>
+                {websiteRoutes.map((value, index) => (
+                  <li key={index}>
+                    <Link
+                      to={value.path}
+                      className="btn btn-ghost btn-lg rounded-xl font-serif"
+                      onClick={() => (detailsRef.current.open = false)}
+                    >
+                      {value.title}
+                    </Link>
+                  </li>
+                ))}
               </ul>
             </details>
           </div>
