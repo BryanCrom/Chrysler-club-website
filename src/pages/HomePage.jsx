@@ -1,10 +1,7 @@
 //Author: Bryan Crombach
 //Purpose: Display all the home page information
 import { offerInfo, homePageInfo } from "../constants";
-
-import OfferText from "../components/OfferText";
-import TextBlock from "../components/TextBlock";
-import Border from "../components/Border";
+import { OfferText, TextBlock, Border } from "../components";
 
 import car1 from "../assets/car1.jpg";
 import car3 from "../assets/car3.jpg";
@@ -61,9 +58,9 @@ const HomePage = () => {
               <h1 className="mb-4 text-center font-serif text-3xl font-bold underline">
                 What We Offer
               </h1>
-              {offerInfo.map((info, index) => (
+              {offerInfo.map((value, index) => (
                 <div key={index} className="my-4">
-                  <OfferText {...info} />
+                  <OfferText {...value} />
                 </div>
               ))}
             </div>
