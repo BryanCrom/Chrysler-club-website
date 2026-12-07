@@ -1,3 +1,5 @@
+// Author: Bryan Crombach
+// Purpose: main structure of the application
 import { Routes, Route } from "react-router";
 
 import Navbar from "./components/Navbar.jsx";

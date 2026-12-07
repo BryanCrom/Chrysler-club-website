@@ -1,3 +1,5 @@
+//Author: Bryan Crombach
+//Purpose: displays the a title + description text block formatted for the offer section
 const OfferText = ({ title, description }) => {
   return (
     <div className="flex flex-col items-center justify-center">

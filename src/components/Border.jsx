@@ -1,3 +1,5 @@
+//Author: Bryan Crombach
+//Purpose: displays the iconic chrysler magazine border around any content
 const Border = (props) => {
   return (
     <div className="h-full border-8 border-red-900 p-0.5">

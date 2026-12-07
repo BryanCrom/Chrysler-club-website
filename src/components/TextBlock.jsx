@@ -1,3 +1,5 @@
+//Author: Bryan Crombach
+//Purpose: displays a simple title + description text block
 const TextBlock = ({ title, description }) => {
   return (
     <div className="flex h-full flex-col items-center justify-center">

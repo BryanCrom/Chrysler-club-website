@@ -1,3 +1,5 @@
+//Author: Bryan Crombach
+//Purpose: hook that closes the dropdown menu when the user clicks outside of it
 import { useEffect, useRef } from "react";
 
 const useNav = () => {

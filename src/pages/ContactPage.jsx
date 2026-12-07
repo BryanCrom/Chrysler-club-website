@@ -1,6 +1,9 @@
-import emailjs from "@emailjs/browser";
+// Author: Bryan Crombach
+// Purpose: Display all the contact page information
 import { useEffect, useRef, useState } from "react";
 import { Turnstile } from "@marsidev/react-turnstile";
+
+import emailjs from "@emailjs/browser";
 
 import Border from "../components/Border";
 import Modal from "../components/Modal";

@@ -1,14 +1,16 @@
-import car1 from "../assets/car1.jpg";
-import car3 from "../assets/car3.jpg";
-import car2 from "../assets/car2.jpg";
-import top from "../assets/chrysler-building.png";
-import membership_form from "../assets/MEMBERSHIP_APPLICATION.pdf";
+//Author: Bryan Crombach
+//Purpose: Display all the home page information
+import { offerInfo, homePageInfo } from "../constants";
 
 import OfferText from "../components/OfferText";
 import TextBlock from "../components/TextBlock";
 import Border from "../components/Border";
 
-import { offerInfo, homePageInfo } from "../constants";
+import car1 from "../assets/car1.jpg";
+import car3 from "../assets/car3.jpg";
+import car2 from "../assets/car2.jpg";
+import top from "../assets/chrysler-building.png";
+import membership_form from "../assets/MEMBERSHIP_APPLICATION.pdf";
 
 const HomePage = () => {
   return (

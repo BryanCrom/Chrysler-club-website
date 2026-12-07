@@ -1,3 +1,5 @@
+//Author: Bryan Crombach
+//Purpose: displays the navbar
 import { Link } from "react-router";
 import { IconMenuDeep } from "@tabler/icons-react";
 

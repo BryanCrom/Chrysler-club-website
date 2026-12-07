@@ -1,3 +1,5 @@
+//Author: Bryan Crombach
+//Purpose: displays the modal to notify the user if their message was sent successfully or not
 const Modal = (props) => {
   return (
     <div className="modal-box flex flex-col items-center justify-center">

@@ -1,3 +1,5 @@
+//Author: Bryan Crombach
+//Purpose: displays the footer information
 import privacy_policy from "../assets/CHRYSLER_CLUB_WEBSITE_PRIVACY_POLICY.pdf";
 
 const Footer = () => {
